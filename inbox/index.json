@@ -302,6 +302,10 @@
     {
       "id": "7fe179dbe3e03bcc55a77767984b28bc5c03c20a3f911c8c13c39cfe72a106c3",
       "sha256": "0eefa2e24647acdcbe7b053d7239cfa1dc82672849f5edac7039c655b2050267"
+    },
+    {
+      "id": "3562dbc24b0c58da66c75de4f53873b334cde2e4c12d00c7e15781eab1ea7d91",
+      "sha256": "d991643fe4eeb67b5234e1f92c5f743103cf33f90502f68f84dff742cec3805e"
     }
   ]
 }
