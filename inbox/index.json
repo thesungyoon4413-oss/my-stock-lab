@@ -342,6 +342,10 @@
     {
       "id": "ff91c5ddc60c409d826f381b389f6f3c30196988844439ea3a11f001cbdf0484",
       "sha256": "d49ca432dc1183f9c9473b753b54ee6a8846535575af31dc7f9e795247ae9d82"
+    },
+    {
+      "id": "bfadddff0575c2619dec47ec129a80190eeb1afdf6b8cb88580eaaa6c91c47d9",
+      "sha256": "175c8543c6e99a84b7f99b1026472dc553cb55bbaa1d596c9d3ff95a3da5834d"
     }
   ]
 }
