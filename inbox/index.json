@@ -378,6 +378,10 @@
     {
       "id": "900298cd1e7f3f676a763d4c234eac2c0f5ac31511c3f93a42d810589bb30594",
       "sha256": "1ae2e2ebb712de171344610bdc3a6fa4b8eb6b6253fd87bd459a5ef5a26970ea"
+    },
+    {
+      "id": "5959e48b47f4b14853cd974cc6a41d4ddeb09266308e8bf01d3fbaf1d84e7e0b",
+      "sha256": "1bc49f184d840c4f6e6b5907990239395a3fae8cba8021e30602e0aeacc4f0a6"
     }
   ]
 }
