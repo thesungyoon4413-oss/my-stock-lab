@@ -418,6 +418,10 @@
     {
       "id": "6b0d24f432f1d87101d9e635c6b7ca87c11b051d06faeecd173e30f7c43a5ec6",
       "sha256": "050799f0bffbcfea5d6a36fa38a588d198ccef58e192f3d67fbbee195c4e1154"
+    },
+    {
+      "id": "0a5fc80af1f8d899ee19c6bc90c8abd89592598cf2e58cb27525487afea1c6a4",
+      "sha256": "c319645caf5cb4fe0c766b04edc6e66cfc068e58e86175e76acc7bb31464ecb9"
     }
   ]
 }
