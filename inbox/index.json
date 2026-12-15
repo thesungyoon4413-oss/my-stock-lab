@@ -486,6 +486,10 @@
     {
       "id": "738cd6fb8be3ac027aa17aaea35130e7e8afa4f89f7ae015e781a795e02eb815",
       "sha256": "63caf19ec8ce9454c323e8509b4f8e840a34c3f435c09799b014261ddf3cf556"
+    },
+    {
+      "id": "9f8b2f0dded6da19c35078620f7c9070493330322c9b6b1bb0c9f03c3dddaa58",
+      "sha256": "c26e685fd241008cb748594a39d85cc4df12c19496793be5c1f44e498b2dabf2"
     }
   ]
 }
