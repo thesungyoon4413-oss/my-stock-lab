@@ -498,6 +498,10 @@
     {
       "id": "fc2a2f424b653983148fe9bec75c48bbc91ab11e2aad6b01045df86c30a256cf",
       "sha256": "5b04202d1dc9c4bbb6fdc5497d5fb23d8846b45c3ebdb9e0f05ab62a326b0f69"
+    },
+    {
+      "id": "016a47d1e014e3f42dd20abfeebe444d4b249f8eba231d0730763ce9b92d8f30",
+      "sha256": "b63929898f86d7aace38cc1844b3f64ef2300c0529950a4f3479bbc3429b19f9"
     }
   ]
 }
