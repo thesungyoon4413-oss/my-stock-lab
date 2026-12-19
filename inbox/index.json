@@ -534,6 +534,10 @@
     {
       "id": "fcc25827b59acfadef7fd5f0b6ebe3150052171290cdb87f34b7d7c1d5d06fa7",
       "sha256": "8997866a0ece8515f7efb96f4a13bf55fe894273eb1048134147f462c27fe0e1"
+    },
+    {
+      "id": "cf7ab8508ecf4725394fcf0177445120c61493679efd54638ebd9cec4e2a453e",
+      "sha256": "cd575cdc19eef132dcacc60a49ca35c3936fbdf49ccca78e67b788370e65b63b"
     }
   ]
 }
