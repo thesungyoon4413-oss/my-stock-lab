@@ -570,6 +570,10 @@
     {
       "id": "a6d72acf54163324eded1ce6f392a975bed95292d2ce0bb16770dc535fe84751",
       "sha256": "85682ae3fe20ed2d21f825992070548c4f0f59a4fe28c11325354311e0de7bf0"
+    },
+    {
+      "id": "d2814ed374ca2fa882a1b5e7b2708fa91a615d4ea30649aab90a7b287e7f9703",
+      "sha256": "8f5be9a4a5b4309790c4715ee7593113a2dd6bc0ee4534aa24c0fbcc17de91ab"
     }
   ]
 }
