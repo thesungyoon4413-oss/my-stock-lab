@@ -638,6 +638,10 @@
     {
       "id": "008bbd98ab3e405ea4087d5d6a9603419b6551291bcf21daabc60e79921b77de",
       "sha256": "2332f5773b847b4d45862e339a656000e0dd487cc7a1bc32f8f5f86813b62e19"
+    },
+    {
+      "id": "dc7ae21b81ec5eaeec8adfcd734851ca4ae6983786c39f7445ea85e40a6679c9",
+      "sha256": "a081d9624c1123d28acdc55be29e20cc843a7c266ed895a2dcc494f5e1ed84a1"
     }
   ]
 }
