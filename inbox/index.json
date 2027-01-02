@@ -678,6 +678,10 @@
     {
       "id": "2128650723191ce225f534b6dcfab13a81ec52f91c49fac958ad896e7439ff97",
       "sha256": "00d31cf8cd48a5013db889716b9fea52dbbf750b355673f50864c2dde8c3c9a6"
+    },
+    {
+      "id": "c2672ee6d50e34fe24cf3a12cac0c1891cc06f1b179f0e8b464188adab2c27f3",
+      "sha256": "0deaaf67d1202e57746f5b0bf08902118ddeb85c30d9467a78c7e619a758a6e9"
     }
   ]
 }
